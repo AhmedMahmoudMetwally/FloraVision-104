@@ -51,9 +51,6 @@ A reproducible end-to-end **image classification benchmark** built to classify *
   - Confusion matrices highlighting the most frequently confused classes.
   - Training/validation learning curves comparing augmentation, transfer learning, fine-tuning, and hyperparameters.
   - Visual grid of correct vs. misclassified predictions with failure-pattern analysis and VLM resource discussion.
-
----
-
 ## 📦 Deliverables
 - Python Notebooks for data preparation, training, experiments, evaluation, and inference.
 - Saved model checkpoints (or links), Qwen-VL identifier/adapter weights, experiment logs, and figures.
