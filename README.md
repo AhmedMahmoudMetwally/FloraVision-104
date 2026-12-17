@@ -1,11 +1,12 @@
 # 🌸 Petals to the Metal: 104-Class Flower Classification Benchmark
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
 [![Deep Learning](https://img.shields.io/badge/Deep%20Learning-Computer%20Vision-blue)]()
 [![Models](https://img.shields.io/badge/Models-CNN%20%7C%20Transfer%20Learning%20%7C%20Qwen--VL-green)]()
 [![Dataset](https://img.shields.io/badge/Dataset-104%20Classes-orange)]()
 
 ## 📌 Overview
-A reproducible end-to-end **image classification benchmark** built to classify **104 flower species** using the **Petals to the Metal** dataset. This project systematically compares a **custom CNN trained from scratch**, three classic **ImageNet-pretrained CNNs (VGG, ResNet, GoogLeNet)**, a **Vision-Language Model (Qwen-VL)** in zero-shot mode, and a **CNN Ensemble** to evaluate whether combining architectures boosts generalization.
+A reproducible end-to-end **image classification benchmark** built to classify **104 flower species** using the **Petals to the Metal** dataset. This project systematically compares a **custom CNN trained from scratch**, three classic **ImageNet-pretrained CNNs (VGG, ResNet, GoogLeNet)**, a **Vision-Language Model (Qwen-VL)** in zero-shot mode, and a **CNN Ensemble** to evaluate whether combining architectures improves generalization.
 
 ---
 
@@ -61,7 +62,7 @@ A reproducible end-to-end **image classification benchmark** built to classify *
 
 ---
 
-# 2. مشروع كشف النصوص المولّدة بالذكاء الاصطناعي (NLP & Transformers)
+### المشروع الثاني: كشف النصوص المولّدة بالذكاء الاصطناعي (HC3 Benchmark)
 
 ```markdown
 # 🤖 AI-Generated Text Detection: RNNs vs. Transformers (HC3 Benchmark)
@@ -130,5 +131,3 @@ A reproducible **binary classification system** designed to distinguish **Human-
 - Saved checkpoints (or links), vocabulary/tokenizer files, experiment logs, and generated plots.
 - Comprehensive **PDF Technical Report** and reproducible dependency/execution instructions.
 ```[cite: 16, 17]
-
-لو حابب أدمج الاتنين في `README` واحد كـ Portfolio للمشروعين أو أزود قسم `Project Structure` و `Installation` جاهز، قولي!
